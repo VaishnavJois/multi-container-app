@@ -26,7 +26,7 @@ router.post('/', (req, res) => {
 // POST - Destroy todo item
 router.post('/todo/destroy', async (req, res) => {
     const taskKey = req.body._key;
-    const err = await Todo.findOneAndRemove({_id: taskKey})
+    const err = await Todo.findOneAndDelete({_id: taskKey})
     res.redirect('/');
 });
 

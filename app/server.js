@@ -15,7 +15,7 @@ app.locals.moment = moment;
 // Database connection
 const db = require('./config/keys').mongoProdURI;
 mongoose
-    .connect(db, { useNewUrlParser: true })
+    .connect(db)
     .then(() => console.log(`Mongodb Connected`))
     .catch(error => console.log(error));
 
